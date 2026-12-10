@@ -59,3 +59,8 @@ This project is deployed using Vercel.
 ---
 
 Created as a web development portfolio project.
+## Website Demo
+
+Watch the AURORA DIGITAL website screen recording:
+
+[▶ Watch AURORA DIGITAL Demo](public/AURORA%20DIGITAL.mp4)
